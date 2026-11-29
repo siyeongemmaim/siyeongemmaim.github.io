@@ -64,7 +64,7 @@ export default function Home() {
               <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
                 <a className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
                   <strong className={"framer-text"}>
-                    {"EXPLORE more BELOW."}
+                    {"I’m Emma."}
                   </strong>
                 </a>
               </h1>
