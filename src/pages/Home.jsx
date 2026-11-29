@@ -912,7 +912,7 @@ export default function Home() {
                   </em>
                   <br className={"framer-text"} />
                   <em className={"framer-text"}>
-                    {"how to use. I like designing."}
+                    {"how to use. I like designing with pain."}
                   </em>
                 </h1>
               </div>
@@ -940,9 +940,9 @@ export default function Home() {
                   </span>
                   <br className={"framer-text"} />
                   <br className={"framer-text"} />
-                  <span style={{"--framer-text-color":"rgb(0, 0, 0)"}} className={"framer-text"}>
+                  <em style={{"--framer-text-color":"rgb(0, 0, 0)"}} className={"framer-text"}>
                     {"Mainly used Artlist."}
-                  </span>
+                  </em>
                 </h1>
               </div>
               <div className={"framer-gya5yx"} data-framer-component-type={"RichTextContainer"} style={{"transform":"none"}}>
@@ -963,7 +963,9 @@ export default function Home() {
                   {"Cursor"}
                   <br className={"framer-text"} />
                   <br className={"framer-text"} />
-                  {"Mainly used to generate artifacts for internal tools."}
+                  <em className={"framer-text"}>
+                    {"Mainly used to generate artifacts for internal tools."}
+                  </em>
                 </h1>
               </div>
             </div>
