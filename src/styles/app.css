@@ -1,0 +1,28 @@
+/* Behaviour styles layered on top of the extracted Framer CSS (src/styles/framer.css). */
+html body { background: rgb(227, 227, 227); }
+
+/* Custom cursor (Framer cursor component "ll3Ma") hides the native pointer everywhere. */
+html.custom-cursor, html.custom-cursor * { cursor: none !important; }
+.site-cursor {
+  position: fixed; top: 0; left: 0; z-index: 13; pointer-events: none;
+  width: 20px; height: 20px; transition: opacity 0.2s;
+  will-change: transform;
+}
+.site-cursor svg { display: block; }
+
+/* Asterisk hover: rotate 360deg + scale 1.1, tween ~0.4s ease [0,0,0,1]. */
+[data-framer-name="Asterisk"] > [data-framer-component-type="SVG"] {
+  transition: transform 0.4s cubic-bezier(0, 0, 0, 1);
+}
+[data-framer-name="Asterisk"] > [data-framer-component-type="SVG"]:hover {
+  transform: rotate(360deg) scale(1.1);
+}
+
+/* Scroll-appear for every content block (matches Framer's: rise 150px + fade, 1s, ease [0,0,0,1]).
+   Uses the `translate` property so elements keep their own transforms. */
+.reveal { transition: opacity 1s cubic-bezier(0, 0, 0, 1), translate 1s cubic-bezier(0, 0, 0, 1); }
+.reveal-hidden { opacity: 0 !important; translate: 0 150px; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; }
+  .reveal-hidden { opacity: 1 !important; translate: none; }
+}
