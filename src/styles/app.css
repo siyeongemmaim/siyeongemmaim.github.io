@@ -45,3 +45,6 @@ html.custom-cursor, html.custom-cursor * { cursor: none !important; }
 .resume-marquee { animation: resume-marquee 40s linear infinite; }
 .resume-marquee:hover { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .resume-marquee { animation: none; } }
+
+/* Footer copyright line: very small, 50% black (opacity 0.5 is set on the element). */
+.site-copyright .framer-text { --framer-font-size: 10px; font-size: 10px; }
