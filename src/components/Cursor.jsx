@@ -19,8 +19,9 @@ export default function Cursor() {
       const cursorEl = ref.current
       if (cursorEl) cursorEl.style.transform = `translate(${e.clientX}px, ${e.clientY}px) translate(-50%, -50%)`
       const el = e.target instanceof Element ? e.target : null
-      // Any real link (in-site page or off-site) gets the top-right arrow.
-      if (el?.closest('a[href]')) { setVariant('click'); setVisible(true); return }
+      // Any real link (in-site page or off-site) gets the top-right arrow — except the back arrow,
+      // which keeps the regular dot.
+      if (el?.closest('a[href]') && !el.closest('[data-back-link]')) { setVariant('click'); setVisible(true); return }
       const target = el?.closest('[data-framer-cursor]')
       const v = VARIANT_BY_ID[target?.getAttribute('data-framer-cursor')] ?? 'dot'
       setVariant(v === 'click' ? 'dot' : v) // "clickable" only when it actually links somewhere

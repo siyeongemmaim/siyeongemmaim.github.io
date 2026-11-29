@@ -18,6 +18,14 @@ html.custom-cursor, html.custom-cursor * { cursor: none !important; }
   transform: rotate(360deg) scale(1.1);
 }
 
+/* Back arrow hover: nudge left with an easeOutBack overshoot. */
+[data-back-link] > [data-framer-component-type="SVG"] {
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+[data-back-link]:hover > [data-framer-component-type="SVG"] {
+  transform: translateX(-8px);
+}
+
 /* Scroll-appear for every content block (matches Framer's: rise 150px + fade, 1s, ease [0,0,0,1]).
    Uses the `translate` property so elements keep their own transforms. */
 .reveal { transition: opacity 1s cubic-bezier(0, 0, 0, 1), translate 1s cubic-bezier(0, 0, 0, 1); }
@@ -26,3 +34,14 @@ html.custom-cursor, html.custom-cursor * { cursor: none !important; }
   .reveal { transition: none; }
   .reveal-hidden { opacity: 1 !important; translate: none; }
 }
+
+/* "FULL RESUME HERE": endless horizontal scroll. The row holds the phrase twice over (24x), so
+   moving it by half its width (+ half the 31px gap) loops seamlessly; centered ±25% keeps both
+   screen edges covered. Pauses on hover so it's easy to click. */
+@keyframes resume-marquee {
+  from { transform: translateX(calc(25% + 15.5px)); }
+  to { transform: translateX(calc(-25% - 15.5px)); }
+}
+.resume-marquee { animation: resume-marquee 40s linear infinite; }
+.resume-marquee:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .resume-marquee { animation: none; } }

@@ -1,5 +1,5 @@
 import { useLayoutEffect, useEffect, useRef } from 'react'
-import { useLocation } from 'react-router-dom'
+import { useLocation, useNavigationType } from 'react-router-dom'
 import { getLenis } from '../lib/lenis.js'
 import THRESHOLDS from '../lib/revealThresholds.json'
 
@@ -41,15 +41,54 @@ function collectBlocks(root) {
   })
 }
 
+// Scroll position per history entry, so going back (arrow or browser button) lands exactly
+// where the visitor left off. New navigations start at the top.
+const scrollByKey = new Map()
+let currentKey = null
+let initialKey = null // first page of the visit: no transition on initial load
+let hasNavigated = false
+if (typeof window !== 'undefined') {
+  if ('scrollRestoration' in window.history) window.history.scrollRestoration = 'manual'
+  window.addEventListener('scroll', () => { if (currentKey) scrollByKey.set(currentKey, window.scrollY) }, { passive: true })
+}
+
+function scrollToY(y) {
+  const lenis = getLenis()
+  if (lenis) lenis.scrollTo(y, { immediate: true, force: true })
+  else window.scrollTo(0, y)
+}
+
+// In-site page transition: the new page rises in from below.
+const ENTER_EASE = 'cubic-bezier(0.16, 1, 0.3, 1)'
+
 export default function Page({ children }) {
   const ref = useRef(null)
-  const { pathname } = useLocation()
+  const { key, pathname } = useLocation()
+  const navType = useNavigationType()
 
   useLayoutEffect(() => {
-    const lenis = getLenis()
-    if (lenis) lenis.scrollTo(0, { immediate: true })
-    else window.scrollTo(0, 0)
-  }, [pathname])
+    currentKey = null // ignore scroll events caused by the swap itself
+    const target = navType === 'POP' ? scrollByKey.get(key) ?? 0 : 0
+    scrollToY(target)
+    // later layout (fonts, media) can briefly cap the page height; retry until we get there
+    const timers = target ? [60, 200, 500].map((ms) => setTimeout(() => {
+      if (Math.abs(window.scrollY - target) > 2) scrollToY(target)
+    }, ms)) : []
+    currentKey = key
+    scrollByKey.set(key, target)
+
+    const pageRoot = ref.current?.querySelector('[data-framer-root]')
+    let anim
+    if (initialKey === null) initialKey = key
+    if (key !== initialKey) hasNavigated = true
+    if (hasNavigated && pageRoot && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      anim = pageRoot.animate(
+        [{ transform: 'translateY(120px)', opacity: 0 }, { transform: 'none', opacity: 1 }],
+        { duration: 800, easing: ENTER_EASE },
+      )
+    }
+    return () => { timers.forEach(clearTimeout); anim?.cancel() }
+  }, [key, navType])
 
   useEffect(() => {
     const root = ref.current
@@ -75,7 +114,13 @@ export default function Page({ children }) {
         if (!e.isIntersecting) continue
         const el = e.target
         const amount = amountFor(el)
-        if (amount > 0 && e.intersectionRatio < amount && e.intersectionRect.height < amount * window.innerHeight) continue
+        if (amount > 0 && e.intersectionRatio < amount && e.intersectionRect.height < amount * window.innerHeight) {
+          // While hidden the element sits 150px lower, and a clipping parent can cut that part off
+          // for good — so also measure its real, unshifted position against the viewport.
+          const r = e.boundingClientRect, vh = window.innerHeight
+          const seen = Math.min(r.bottom - 150, vh) - Math.max(r.top - 150, 0)
+          if (seen < amount * Math.min(r.height, vh)) continue
+        }
         io.unobserve(el)
         el.style.transition = `opacity 1s ${REVEAL_EASE}, transform 1s ${REVEAL_EASE}`
         requestAnimationFrame(() => { el.style.opacity = '1'; el.style.transform = 'none' })

@@ -1,5 +1,6 @@
 // Generated from the Framer site by scripts/convert.mjs — page /work/work-webtoon
 import { Link } from 'react-router-dom'
+import BackLink from '../components/BackLink.jsx'
 import Video from '../components/Video.jsx'
 import Counter from '../components/Counter.jsx'
 import TapGallery from '../components/TapGallery.jsx'
@@ -12,7 +13,7 @@ export default function WorkWebtoon() {
         </div>
         <div className={"framer-9amc5e-container"}>
           <div className={"framer-XdaNG framer-kmzeow framer-v-1bkhejq"} data-framer-name={"Variant 2 - If work"} style={{"width":"100%"}}>
-            <Link to="/" className={"framer-9g232i framer-aofip6"}>
+            <BackLink className={"framer-9g232i framer-aofip6"}>
               <div data-framer-component-type={"SVG"} className={"framer-15x72tv"} aria-hidden={"true"} style={{"imageRendering":"pixelated","flexShrink":"0"}}>
                 <div className={"svgContainer"} style={{"width":"100%","height":"100%","aspectRatio":"inherit"}}>
                   <svg style={{"width":"100%","height":"100%"}}>
@@ -23,7 +24,7 @@ export default function WorkWebtoon() {
               <div className={"framer-1vvtm0r-container"}>
                 <div data-back-hijacker={"active"} style={{"position":"absolute","top":"0","left":"0","width":"1px","height":"1px","backgroundColor":"transparent","zIndex":"-1","pointerEvents":"none","opacity":"0"}} />
               </div>
-            </Link>
+            </BackLink>
           </div>
         </div>
         <div className={"framer-exkzn-container"}>

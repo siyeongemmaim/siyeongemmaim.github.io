@@ -22,7 +22,7 @@ export default function Home() {
                 <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
                   <a className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
                     <strong className={"framer-text"}>
-                      {"Hello, I’m Emma IM."}
+                      {"Hello,"}
                     </strong>
                   </a>
                 </h1>
@@ -1003,7 +1003,7 @@ export default function Home() {
         </div>
         <div className={"framer-1niwilw hidden-14iuzed"} data-framer-name={"Work Carousel 1"} style={{"willChange":"transform","opacity":"0","transform":"translateY(150px)"}}>
           <div className={"framer-dln5tk"} data-framer-name={"Left"}>
-            <div className={"framer-ypmc71"} data-framer-cursor={"c716c1"} data-framer-name={"Title"}>
+            <div className={"framer-ypmc71 resume-marquee"} data-framer-cursor={"c716c1"} data-framer-name={"Title"}>
               <div className={"framer-uospft"} data-framer-component-type={"RichTextContainer"} style={{"transform":"none"}}>
                 <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
                   <a href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
@@ -1112,7 +1112,116 @@ export default function Home() {
                   </a>
                 </h1>
               </div>
-            </div>
+            
+              <div className={"framer-uospft"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-7swx5v"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-rqidd1"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-1o1s81c"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-odcnko"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-dige5k"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-12ha2c4"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-cmx84v"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-1xuv4je"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-sn8sfq"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-1f2ljjp"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+              <div className={"framer-1xxhmkr"} data-framer-component-type={"RichTextContainer"} aria-hidden={"true"} style={{"transform":"none"}}>
+                <h1 className={"framer-text framer-styles-preset-p2nbt7"} data-styles-preset={"fFg9cJTYh"} dir={"auto"}>
+                  <a tabIndex={-1} href="https://docs.google.com/document/d/1Tt5NL9idq70ziM2bm_GZV009vjuMJ7C2zvk6n1p4brE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className={"framer-text framer-styles-preset-1vlxouk"} data-styles-preset={"v2eVJj7op"}>
+                    <strong className={"framer-text"}>
+                      {"FULL RESUME HERE"}
+                    </strong>
+                  </a>
+                </h1>
+              </div>
+</div>
           </div>
         </div>
         <div className={"framer-13fv4b2 hidden-14iuzed"} style={{"willChange":"transform","opacity":"0","transform":"translateY(150px)"}}>

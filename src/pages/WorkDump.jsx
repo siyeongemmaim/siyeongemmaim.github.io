@@ -1,5 +1,6 @@
 // Generated from the Framer site by scripts/convert.mjs — page /work/work-dump
 import { Link } from 'react-router-dom'
+import BackLink from '../components/BackLink.jsx'
 import Video from '../components/Video.jsx'
 
 export default function WorkDump() {
@@ -10,7 +11,7 @@ export default function WorkDump() {
         </div>
         <div className={"framer-54jo77-container"}>
           <div className={"framer-XdaNG framer-kmzeow framer-v-1bkhejq"} data-framer-name={"Variant 2 - If work"} style={{"width":"100%","opacity":"1"}}>
-            <Link to="/" className={"framer-9g232i framer-aofip6"} style={{"opacity":"1"}}>
+            <BackLink className={"framer-9g232i framer-aofip6"} style={{"opacity":"1"}}>
               <div data-framer-component-type={"SVG"} className={"framer-15x72tv"} aria-hidden={"true"} style={{"imageRendering":"pixelated","flexShrink":"0","opacity":"1"}}>
                 <div className={"svgContainer"} style={{"width":"100%","height":"100%","aspectRatio":"inherit"}}>
                   <svg style={{"width":"100%","height":"100%"}} preserveAspectRatio={"none"} width={"100%"} height={"100%"}>
@@ -21,7 +22,7 @@ export default function WorkDump() {
               <div className={"framer-1vvtm0r-container"} style={{"opacity":"1"}}>
                 <div data-back-hijacker={"active"} style={{"position":"absolute","top":"0","left":"0","width":"1px","height":"1px","backgroundColor":"transparent","zIndex":"-1","pointerEvents":"none","opacity":"0"}} />
               </div>
-            </Link>
+            </BackLink>
           </div>
         </div>
         <div className={"framer-1l0vtn2-container"}>
